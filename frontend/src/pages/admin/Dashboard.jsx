@@ -26,11 +26,11 @@ export default function AdminDashboard() {
   }
 
   const statCards = [
-    { label: 'Total Users', value: stats?.totalUsers || 0, icon: '👥', color: 'var(--accent-cyan)' },
+    { label: 'Total Users', value: stats?.totalUsers || 0, icon: '👥', color: 'var(--accent-indigo)' },
     { label: 'Tenants', value: stats?.totalTenants || 0, icon: '🔍', color: 'var(--accent-violet)' },
     { label: 'Owners', value: stats?.totalOwners || 0, icon: '🏡', color: 'var(--accent-green)' },
     { label: 'Total Listings', value: stats?.totalListings || 0, icon: '🏠', color: 'var(--accent-blue)' },
-    { label: 'Active Listings', value: stats?.activeListings || 0, icon: '📋', color: 'var(--accent-cyan)' },
+    { label: 'Active Listings', value: stats?.activeListings || 0, icon: '📋', color: 'var(--accent-indigo)' },
     { label: 'Filled Listings', value: stats?.filledListings || 0, icon: '✅', color: 'var(--accent-green)' },
     { label: 'Total Interests', value: stats?.totalInterests || 0, icon: '❤️', color: 'var(--accent-red)' },
     { label: 'Accepted Matches', value: stats?.acceptedMatches || 0, icon: '🤝', color: 'var(--accent-green)' },

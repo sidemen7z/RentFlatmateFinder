@@ -129,7 +129,7 @@ export default function BrowseListings() {
               ) : (
                 <div style={{
                   height: '180px',
-                  background: 'linear-gradient(135deg, rgba(6,182,212,0.1), rgba(139,92,246,0.1))',
+                  background: 'linear-gradient(135deg, #ede9fe, #e0e7ff)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -171,13 +171,13 @@ export default function BrowseListings() {
                 {listing.compatibility?.explanation && (
                   <p style={{
                     fontSize: '0.82rem',
-                    color: 'var(--text-muted)',
+                    color: 'var(--text-secondary)',
                     marginBottom: '16px',
                     lineHeight: 1.5,
                     padding: '10px 12px',
-                    background: 'rgba(30, 41, 59, 0.5)',
+                    background: 'rgba(99, 102, 241, 0.04)',
                     borderRadius: 'var(--radius-sm)',
-                    borderLeft: '3px solid var(--accent-cyan)',
+                    borderLeft: '3px solid var(--accent-indigo)',
                   }}>
                     {listing.compatibility.is_fallback && '⚠️ '}{listing.compatibility.explanation}
                   </p>

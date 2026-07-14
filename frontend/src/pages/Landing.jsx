@@ -104,7 +104,7 @@ export default function Landing() {
               fontSize: '1.3rem',
               marginBottom: '16px',
               fontFamily: 'var(--font-heading)',
-              color: 'var(--accent-cyan)',
+              color: 'var(--accent-indigo)',
             }}>
               🏡 For Owners
             </h3>

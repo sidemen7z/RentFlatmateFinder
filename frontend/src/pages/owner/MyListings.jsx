@@ -97,7 +97,7 @@ export default function MyListings() {
               ) : (
                 <div style={{
                   height: '160px',
-                  background: 'linear-gradient(135deg, rgba(6,182,212,0.1), rgba(139,92,246,0.1))',
+                  background: 'linear-gradient(135deg, #ede9fe, #e0e7ff)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',

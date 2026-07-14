@@ -90,7 +90,7 @@ export default function IncomingInterests() {
                     {interest.tenant?.tenantProfile && (
                       <div style={{
                         padding: '12px',
-                        background: 'rgba(30, 41, 59, 0.5)',
+                        background: 'rgba(99, 102, 241, 0.04)',
                         borderRadius: 'var(--radius-sm)',
                         marginBottom: '12px',
                         fontSize: '0.85rem',
@@ -108,12 +108,12 @@ export default function IncomingInterests() {
                     {interest.compatibility?.explanation && (
                       <p style={{
                         fontSize: '0.82rem',
-                        color: 'var(--text-muted)',
+                        color: 'var(--text-secondary)',
                         marginBottom: '16px',
                         padding: '10px 12px',
-                        background: 'rgba(30, 41, 59, 0.3)',
+                        background: 'rgba(99, 102, 241, 0.04)',
                         borderRadius: 'var(--radius-sm)',
-                        borderLeft: '3px solid var(--accent-cyan)',
+                        borderLeft: '3px solid var(--accent-indigo)',
                       }}>
                         {interest.compatibility.is_fallback && '⚠️ Fallback: '}{interest.compatibility.explanation}
                       </p>

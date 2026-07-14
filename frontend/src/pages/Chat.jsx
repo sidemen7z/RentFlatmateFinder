@@ -132,7 +132,7 @@ export default function ChatPage() {
         {isTyping && (
           <span style={{
             fontSize: '0.8rem',
-            color: 'var(--accent-cyan)',
+            color: 'var(--accent-indigo)',
             animation: 'pulse 1.5s infinite',
           }}>
             typing...
@@ -185,14 +185,14 @@ export default function ChatPage() {
                     padding: '12px 16px',
                     borderRadius: isMine ? '16px 16px 4px 16px' : '16px 16px 16px 4px',
                     background: isMine
-                      ? 'linear-gradient(135deg, rgba(6,182,212,0.3), rgba(139,92,246,0.3))'
-                      : 'rgba(30, 41, 59, 0.8)',
-                    border: `1px solid ${isMine ? 'rgba(6,182,212,0.3)' : 'var(--border-color)'}`,
+                      ? 'linear-gradient(135deg, rgba(99,102,241,0.12), rgba(139,92,246,0.12))'
+                      : '#f1f3f9',
+                    border: `1px solid ${isMine ? 'rgba(99,102,241,0.2)' : 'var(--border-color)'}`,
                   }}>
                     {!isMine && (
                       <p style={{
                         fontSize: '0.75rem',
-                        color: 'var(--accent-cyan)',
+                        color: 'var(--accent-indigo)',
                         fontWeight: 600,
                         marginBottom: '4px',
                       }}>
@@ -226,7 +226,7 @@ export default function ChatPage() {
             borderTop: '1px solid var(--border-color)',
             display: 'flex',
             gap: '12px',
-            background: 'rgba(15, 23, 42, 0.5)',
+            background: 'rgba(255, 255, 255, 0.7)',
           }}
         >
           <input

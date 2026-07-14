@@ -49,6 +49,7 @@ export default function Register() {
             background: 'var(--bg-input)',
             borderRadius: 'var(--radius-sm)',
             padding: '4px',
+            border: '1px solid var(--border-color)',
           }}>
             {['tenant', 'owner'].map((role) => (
               <button
@@ -59,7 +60,7 @@ export default function Register() {
                   flex: 1,
                   padding: '10px',
                   border: 'none',
-                  borderRadius: '6px',
+                  borderRadius: '8px',
                   cursor: 'pointer',
                   fontWeight: 600,
                   fontSize: '0.9rem',
@@ -67,6 +68,7 @@ export default function Register() {
                   transition: 'all 0.2s',
                   background: form.role === role ? 'var(--gradient-primary)' : 'transparent',
                   color: form.role === role ? '#fff' : 'var(--text-secondary)',
+                  boxShadow: form.role === role ? '0 2px 8px rgba(99,102,241,0.3)' : 'none',
                 }}
               >
                 {role === 'tenant' ? '🔍 Tenant' : '🏡 Owner'}
